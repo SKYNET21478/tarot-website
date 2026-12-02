@@ -385,3 +385,20 @@ header nav a.flag:focus-visible {
 .card.launch {
   border: 2px solid var(--accent);
 }
+
+/* Google Play 바로가기 단추 */
+a.play-link {
+  display: inline-block;
+  padding: 10px 18px;
+  border-radius: 10px;
+  background: var(--accent);
+  color: var(--card);
+  font-weight: bold;
+  text-decoration: none;
+}
+
+a.play-link:hover,
+a.play-link:focus-visible {
+  opacity: 0.9;
+  text-decoration: underline;
+}
