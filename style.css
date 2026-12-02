@@ -349,3 +349,39 @@ header nav a.flag:hover,
 header nav a.flag:focus-visible {
   opacity: 1;
 }
+
+/* 홈 화면 미리보기: 옆으로 넘겨 보는 스크린샷 줄 */
+.shots {
+  display: flex;
+  gap: 12px;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  padding-bottom: 8px;
+}
+
+.shots figure {
+  flex: 0 0 auto;
+  width: 180px;
+  margin: 0;
+  scroll-snap-align: start;
+  text-align: center;
+}
+
+.shots img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+  border: 1px solid var(--line);
+}
+
+.shots figcaption {
+  font-size: 13px;
+  color: var(--muted);
+  margin-top: 6px;
+}
+
+/* 출시 소식 카드: 테두리를 강조색으로 눈에 띄게 */
+.card.launch {
+  border: 2px solid var(--accent);
+}
